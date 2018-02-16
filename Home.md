@@ -1,3 +1,3 @@
 Welcome to the BookCollections wiki!
 
-User Stories
+[User Stories](https://github.com/markrae/BookCollections/wiki/User-Stories)
