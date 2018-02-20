@@ -2,6 +2,8 @@ Minimum viable product standard:
 * As a user, I can create a collection, so that my items have something to go in.
 * As a user, I can add items to my collection by typing in a title or ISBN, so that my collection is populated.
 * As a user, I can view my collection, so that I don't rebuy books.
+    * User views list of books through a ListView.
+        * ListView Adapter interfaces with dataset.
 
 Additional features:
 * As a user, I can move items from one collection to another, so that I can reorganize.
