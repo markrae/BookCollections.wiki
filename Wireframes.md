@@ -1,2 +1,2 @@
-Initial Wireframe
-![Book Collections Wireframe](BookCollections/Wireframes/BookCollections Wireframe.png)
+### Initial Wireframe
+![Book Collections Wireframe](https://github.com/markrae/BookCollections/raw/master/Wireframes/BookCollections%20Wireframe.png)
