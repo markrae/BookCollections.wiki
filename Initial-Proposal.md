@@ -1,7 +1,7 @@
 # The Professional's Library
 ## Overview
-A veterinary pathologist I know has a sizeable library of expensive reference textbooks. She wished there was an application that would allow professionals like her to catalog their collection for tax, insurance and purchase planning purposes. Additional features I thought up later include a lend/borrow system and more in-depth categorization.
-She often attends conferences where textbook sellers are willing to cut deals on these spendy texts (like $300 for a $800 set). The problem is she can't remember all the books and which editions she already owns. A primary use case of the application would be to allow the user to list her collection from a phone or website.
+* A veterinary pathologist I know has a sizeable library of expensive reference textbooks. She wished there was an application that would allow professionals like her to catalog their collection for tax, insurance and purchase planning purposes. Additional features I thought up later include a lend/borrow system and more in-depth categorization.
+* She often attends conferences where textbook sellers are willing to cut deals on these spendy texts (like $300 for a $800 set). The problem is she can't remember all the books and which editions she already owns. A primary use case of the application would be to allow the user to list her collection from a phone or website.
 ## Features
 * ### Cataloging Simplicity
     * User need only enter the textbook's ISBN to have much of the info filled in automatically. For books with barcodes, just snap a photo of the code.
